@@ -4,4 +4,4 @@
 
 * Logging library for better logging.
 
-* Integration tests for checking the behaviour of the REST Endpoints (this would be a lot easier if we can different configurations based on the environment, see point 2 above).
+* Integration tests for checking the behaviour of the REST Endpoints (this would be a lot easier if we have different configurations based on different environments, see point 2 above).
