@@ -8,6 +8,21 @@
   - A simple get request for this endpoint.
 
 * For POST /portfolio/addTrade
+  1. 
+```
+{
+       tradeType: "BUY",
+       price: 1500,
+       count: 100,
+       stock: {
+          name: "HDFC",
+          symbol: "HDFC"
+       }
+    }
+
+```
+
+
 
 * For POST /portfolio/removeTrade
 
