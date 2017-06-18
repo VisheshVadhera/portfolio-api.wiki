@@ -11,7 +11,7 @@ Following design decisions were made:
    - model1/model1.preconditions.js - Contains methods which check preconditions before an http request is routed to methods in the controller files.
 ```
 
-* Models:
+*  Models:
 
 ```
 Stock: name, symbol, createdAt.
@@ -19,9 +19,9 @@ Trade: tradeType, count, price, createdAt, stock (reference to the stock id).
 Portfolio: name, trades (Reference to the trade ids)
 ```
 Relationship between the models:
-* ___Trade___ to ___Stock___ is a one to one relationship.
-* ___Trade___ to ___Portfolio___ is many to one relationship. 
+```
+Trade to Stock is a one to one relationship.
+Trade to Portfolio is many to one relationship.
+```
 
-
-
- 
+* Since a POST request has data sent by the user which needs to be stored on the backend, it is important to check for preconditions before handing over the control to the controllers. This is being done in the portfolio.preconditions.js file which has methods checking for preconditions  
