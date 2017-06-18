@@ -78,8 +78,17 @@ Result 422
 Result 422
 ```
 
-* For POST /portfolio/removeTrade
-
-
+* For POST /portfolio/removeTrade/:tradeId
+A simple post request with the id of the trade which needs to be removed.
 
 * For POST /portfolio/updateTrade
+```
+{
+       _id: <id>
+       tradeType: "BUY",
+       price: 1500
+       count: 100
+    }
+
+Result 200
+```
