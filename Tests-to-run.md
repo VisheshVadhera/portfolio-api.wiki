@@ -66,7 +66,6 @@ Result 422
 ```
 
 ```
-```
 {
        tradeType: "BUY",
        price: 1500
