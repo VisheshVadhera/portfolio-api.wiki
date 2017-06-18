@@ -84,11 +84,51 @@ A simple post request with the id of the trade which needs to be removed.
 * For POST /portfolio/updateTrade
 ```
 {
-       _id: <id>
+       _id: <id>,
        tradeType: "BUY",
        price: 1500
        count: 100
     }
 
 Result 200
+```
+
+```
+{
+       tradeType: "BUY",
+       price: 1500
+       count: 100
+    }
+
+Result 422
+```
+
+```
+{
+       _id: <id>,
+       price: 1500
+       count: 100
+    }
+
+Result 422
+```
+
+```
+{
+       _id: <id>,
+       tradeType: "BUY",
+       count: 100
+    }
+
+Result 422
+```
+
+```
+{
+       _id: <id>,
+       tradeType: "BUY",
+       price: 1500
+    }
+
+Result 422
 ```
