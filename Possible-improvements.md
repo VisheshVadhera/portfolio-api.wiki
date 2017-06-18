@@ -1,0 +1,7 @@
+* Instead of sending 500 every time a callback returns an error, an ErrorHandler object can be created which can return a more appropriate status code instead of a more generic 500.
+
+* A library handling configuration variables needs to be integrated into the project so as to better manage the config resources. This would mean variables like server port, MongoDb connection url and port and google finance API can all be moved to the configuration file and can be easily managed from a single place. This would also mean that we can have different configuration files for different environments (dev, prod).
+
+* Logging library for better logging.
+
+* Integration tests for checking the behaviour of the REST Endpoints (this would be a lot easier if we can different configurations based on the environment, see point 2 above).
