@@ -79,7 +79,7 @@ Result 422
 ```
 
 * For POST /portfolio/removeTrade/:tradeId
-A simple post request with the id of the trade which needs to be removed.
+  - A simple post request with the id of the trade which needs to be removed.
 
 * For POST /portfolio/updateTrade
 ```
