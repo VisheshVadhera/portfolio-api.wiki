@@ -7,3 +7,5 @@
 * Integration tests for checking the behaviour of the REST Endpoints (this would be a lot easier if we have different configurations based on different environments, see point 2 above).
 
 * Right now any call to any type of findModelById method doesn't actually check if the model was found or not. This is something which should be done and is an improvement over the current implementation.
+
+* A better way of modelling relationships. Instead of the portfolio referring trades objects, a better structure would be for the portfolio to instead refer to stock objects. This would mean lesser amount of data is transferred to client when fetching the entire portfolio.  
