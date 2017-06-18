@@ -24,4 +24,6 @@ Trade to Stock is a one to one relationship.
 Trade to Portfolio is many to one relationship.
 ```
 
-* Since a POST request has data sent by the user which needs to be stored on the backend, it is important to check for preconditions before handing over the control to the controllers. This is being done in the portfolio.preconditions.js file which has methods checking for preconditions  
+* Since a _POST_ request has data sent by the user which needs to be stored on the backend, it is important to check for preconditions before handing over the control to the controllers. This is being done in the `portfolio.preconditions.js` file which has methods to check for preconditions. If any of the preconditions fail then a `422` status code is sent back to the user with appropriate error message.
+
+* For an error returned by any of the callbacks inside the controllers, a `500` status code is sent back to the user with appropriate error message. This is because there can be multiple reasons of error being sent back by the callback (entity not found, database connection error etc).
